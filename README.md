@@ -1,0 +1,1 @@
+occasional missed 15-min snapshot possible due to local machine sleep/scheduling jitter; no backfill implemented by design.

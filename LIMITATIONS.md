@@ -1,0 +1,3 @@
+The sleep/wake gap limitation (already decided, from a few sessions back)
+
+This new finding: Task Scheduler triggers can silently stop computing "Next Run Time" after weeks of operation, with no error, no history entry, nothing — the only detection method is periodically checking "Next Run Time" is populated. This is a genuinely valuable, portable lesson for real DE work: scheduled-but-silent failure is one of the nastiest failure classes, because "the task still exists and looks fine" gives false confidence. Worth a line in your DQ layer too, actually — see below.
